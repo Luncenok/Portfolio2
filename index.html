@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateusz Idziejczak - AI Safety Researcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="generative-background">
+        <!-- SVG shapes will be dynamically injected here -->
+    </div>
+    
+    <header>
+        <div class="header-content">
+            <h1 id="name"></h1>
+            <p id="tagline"></p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="section-content">
+                <h2>About Me</h2>
+                <p id="bio"></p>
+            </div>
+        </section>
+
+        <section id="papers">
+            <div class="section-content">
+                <h2>Research Papers</h2>
+                <div id="papers-list" class="cards-container">
+                    <!-- Paper cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="section-content">
+                <h2>Projects</h2>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                    <button class="filter-btn" data-filter="android">Android</button>
+                    <button class="filter-btn" data-filter="learning">Android - Learning</button>
+                    <button class="filter-btn" data-filter="university">PUT University</button>
+                    <button class="filter-btn" data-filter="other">Other</button>
+                </div>
+                <div id="projects-list" class="cards-container">
+                    <!-- Project cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <section id="university">
+            <div class="section-content">
+                <h2>University Courses</h2>
+                <div id="university-list" class="cards-container">
+                    <!-- University course cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-content">
+                <h2>Connect With Me</h2>
+                <div id="contact-list" class="contact-links">
+                    <!-- Contact links will be inserted here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© <span id="current-year"></span> - Mateusz Idziejczak</p>
+            <p><small>Every time you refresh, a new visual experience awaits.</small></p>
+        </div>
+    </footer>
+
+    <div id="dynamic-styles">
+        <!-- Dynamically generated CSS will be inserted here -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

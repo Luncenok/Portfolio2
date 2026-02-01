@@ -1,0 +1,363 @@
+{
+  "personalInfo": {
+    "name": "Mateusz Idziejczak",
+    "tagline": "AI Safety Researcher & Android Developer",
+    "bio": "I'm an AI Safety Researcher with a strong background in software development, particularly Android applications. My research is centered on the evaluation of large language models (LLMs), particularly their potential for persuasion and deception. I am the author of \"Among Them: A game-based framework for assessing persuasion capabilities of LLMs\", a paper that introduces a unique game-based framework to systematically assess LLM persuasiveness. This framework allows for the analysis of specific persuasion techniques employed by LLMs, contributing to a more nuanced understanding of AI deception. In my spare time, I enjoy reading latest AI research papers",
+    "contact": [
+      { "platform": "Email", "url": "mailto:mateusz.idziejczak@student.put.poznan.com", "icon": "email" },
+      { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/mateusz-idziejczak-a2aa65248", "icon": "linkedin" },
+      { "platform": "GitHub", "url": "https://github.com/Luncenok", "icon": "github" }
+    ]
+  },
+  "researchPapers": [
+    {
+      "title": "Among Them: A game-based framework for assessing persuasion capabilities of LLMs",
+      "authors": "Idziejczak M., Korzavatykh V., Stawicki M., Chmutov A., Korcz M., Błądek I., Brzezinski D.",
+      "venue": "Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) 2025",
+      "abstract": "In this paper, we present an Among Us-inspired game framework for assessing LLM deception skills in a controlled environment. The proposed framework makes it possible to compare LLM models by game statistics, as well as quantify in-game manipulation according to 25 persuasion strategies from social psychology and rhetoric.",
+      "link": "https://arxiv.org/abs/2502.20426",
+      "year": 2025
+    },
+    {
+      "title": "Soon",
+      "authors": "",
+      "venue": "",
+      "abstract": "",
+      "link": null,
+      "year": 2025
+    }
+  ],
+  "projects": [
+    {
+      "title": "Among Them",
+      "description": "A platform for analyzing and comparing the persuasive capabilities of Large Language Models through simulated social deduction gameplay inspired by Among US. This framework enables systematic assessment of LLM persuasive abilities.",
+      "tags": ["AI", "LLM", "Game Framework", "Research", "Python"],
+      "link": "https://github.com/Farmerobot/among_them",
+      "type": "ai"
+    },
+    {
+      "title": "TaxGPT",
+      "description": "AI Tax assistant helping to fill Polish tax forms. Leverages large language models to simplify tax preparation and provide guidance through complex tax regulations.",
+      "tags": ["AI", "LLM", "Tax Assistance", "Python", "NLP"],
+      "link": "https://github.com/Farmerobot/TaxGPT",
+      "type": "ai"
+    },
+    {
+      "title": "Connect4 CV Detector",
+      "description": "Computer Vision project that detects the state of a modified Connect4 game (with dice and bench) from video input. Uses advanced image processing and pattern recognition techniques.",
+      "tags": ["Computer Vision", "Python", "OpenCV", "Game Detection", "Machine Learning"],
+      "link": "https://github.com/Luncenok/connect4cv",
+      "type": "ai"
+    },
+    {
+      "title": "Image Inpainting with GANs",
+      "description": "Computer Vision project focusing on image restoration using Generative Adversarial Networks. Reconstructs missing portions of images with realistic content.",
+      "tags": ["Computer Vision", "GANs", "Deep Learning", "Python", "Image Processing"],
+      "link": "https://github.com/Luncenok/cv-inpainting",
+      "type": "ai"
+    },
+    {
+      "title": "Crack Detection Project",
+      "description": "Deep learning project that detects cracks in concrete slabs using convolutional neural networks and visualizes the results using activation maps.",
+      "tags": ["Deep Learning", "CNN", "Computer Vision", "Activation Maps"],
+      "link": "https://github.com/Luncenok/crack-detection",
+      "type": "ai"
+    },
+    {
+      "title": "Wikipedia Recommender",
+      "description": "Project implementing a Wikipedia recommender system using BeautifulSoup4, spaCy for text preprocessing, lemmatization, stop words removal, and FAISS for efficient similarity search with L2 similarity.",
+      "tags": ["Information Retrieval", "NLP", "Recommender Systems", "FAISS"],
+      "link": "https://github.com/Luncenok/wikipedia-recommender",
+      "type": "ai"
+    },
+    {
+      "title": "Data Mining Projects",
+      "description": "Repository with various data mining implementations covering preprocessing, feature extraction, feature selection, and association rules discovery techniques.",
+      "tags": ["Data Mining", "Machine Learning", "Python", "Feature Engineering", "Data Analysis"],
+      "link": "https://github.com/Luncenok/Data-mining",
+      "type": "ai"
+    },
+    {
+      "title": "Parafia w Zakrzewie",
+      "description": "My second published mobile application developed for a local church. Provides information about church events, schedules, and resources for the parish community.",
+      "tags": ["Android", "Mobile App", "Kotlin", "Community", "Church"],
+      "link": "https://github.com/Luncenok/Parafia-w-Zakrzewie",
+      "type": "android"
+    },
+    {
+      "title": "Parafia w Wielichowie",
+      "description": "My third published mobile application for a local church. Provides information about church events, schedules, and resources for the parish community.",
+      "tags": ["Android", "Mobile App", "Kotlin", "Community", "Church"],
+      "link": "https://github.com/Luncenok/parafia-w-wielichowie",
+      "type": "android"
+    },
+    {
+      "title": "Wulkanowy Contributions",
+      "description": "Contributions to the Wulkanowy app, which is a mobile client for the Polish electronic school diary system. Added features and improvements to enhance user experience.",
+      "tags": ["Android", "Open Source", "Collaboration", "Education", "Kotlin"],
+      "link": "https://github.com/wulkanowy/wulkanowy/pulls?q=is%3Apr+author%3ALuncenok+is%3Aclosed",
+      "type": "android"
+    },
+    {
+      "title": "TEA - Tests, Exams, Assignments",
+      "description": "My first publicly released mobile application created for learning purposes. Developed in collaboration with wojbog.",
+      "tags": ["Android", "Mobile App", "Java", "Learning", "Collaboration"],
+      "link": "https://github.com/wojbog/apka",
+      "type": "android"
+    },
+    {
+      "title": "Android Interview Project",
+      "description": "Project developed as part of a successful job interview process. Demonstrates Android development skills and best practices.",
+      "tags": ["Android", "Kotlin", "Interview", "Mobile App", "Professional"],
+      "link": "https://github.com/Luncenok/android-interview",
+      "type": "android"
+    },
+    {
+      "title": "AKAI Recruitment App",
+      "description": "Simple mobile application created as part of the recruitment process for AKAI (Academic Internet Applications Association).",
+      "tags": ["Android", "Mobile App", "Recruitment", "Kotlin", "Student Project"],
+      "link": "https://github.com/Luncenok/akai-rekrutacja",
+      "type": "android"
+    },
+    {
+      "title": "ZSK Clicker",
+      "description": "A fun, experimental clicker game for Android developed as a learning project. Features incremental gameplay mechanics and simple UI.",
+      "tags": ["Android", "Mobile Game", "Kotlin", "Learning", "Clicker"],
+      "link": "https://github.com/Luncenok/ZSK_Clicker",
+      "type": "learning"
+    },
+    {
+      "title": "100 Days of SwiftUI",
+      "description": "Personal learning journey through the 100 Days of SwiftUI course. Completed 47 out of 100 days, covering various iOS development concepts and techniques.",
+      "tags": ["iOS", "SwiftUI", "Swift", "Learning", "Apple"],
+      "link": "https://github.com/Luncenok/100DaysOfSwiftUI",
+      "type": "learning"
+    },
+    {
+      "title": "Compose Apps",
+      "description": "Collection of various applications built with Jetpack Compose as part of Google's codelabs courses. Explores modern Android UI development.",
+      "tags": ["Android", "Jetpack Compose", "Kotlin", "Modern UI", "Google"],
+      "link": "https://github.com/Luncenok/composeApps",
+      "type": "learning"
+    },
+    {
+      "title": "Advanced Android in Kotlin",
+      "description": "Various small Android applications built following Google's codelabs tutorials. These projects help in understanding the more advanced side of Android development.",
+      "tags": ["Android", "Google Codelabs", "Kotlin", "UI", "Learning"],
+      "link": "https://developer.android.com/codelabs/advanced-android-kotlin-training-testing-survey?hl=en#0",
+      "type": "learning"
+    },
+    {
+      "title": "Android Kotlin Fundamentals",
+      "description": "Various small Android applications built following Google's codelabs tutorials, including Dice Roller, Color My Views, AboutMe, TrackMySleep and other projects. These projects help in understanding the fundamentals of Android development.",
+      "tags": ["Android", "Google Codelabs", "Kotlin", "UI", "Learning"],
+      "link": "https://developer.android.com/courses/kotlin-fundamentals/course",
+      "type": "learning"
+    },
+    {
+      "title": "Java Ants Project",
+      "description": "Object-oriented simulator of fighting ants implemented in Java, demonstrating principles of inheritance, polymorphism, and encapsulation.",
+      "tags": ["Java", "OOP", "Simulation", "Software Design"],
+      "link": "https://github.com/Luncenok/JavaAntsProject",
+      "type": "university"
+    },
+    {
+      "title": "C++ Car Race Project",
+      "description": "Simulation of car races with different vehicle types implemented in C++, showcasing object-oriented programming principles and inheritance hierarchies.",
+      "tags": ["C++", "OOP", "Simulation", "Inheritance"],
+      "link": "https://github.com/Luncenok/C-CarRace",
+      "type": "university"
+    },
+    {
+      "title": "Combinatorial Optimization",
+      "description": "Project implementing iterative DFS and Beam Search algorithms to solve a library books scanning problem, optimizing book selection based on constraints and scoring criteria.",
+      "tags": ["Optimization", "DFS", "Beam Search", "Algorithm Design"],
+      "link": "https://github.com/Luncenok/CombinatorialOptimizationProjekt",
+      "type": "university"
+    },
+    {
+      "title": "INI Parser",
+      "description": "Implementation of a parser for INI configuration files in C as part of Computer Architecture course.",
+      "tags": ["C", "Parser", "Low-Level Programming", "Configuration Files"],
+      "link": "https://github.com/Luncenok/ini_parser",
+      "type": "university"
+    },
+    {
+      "title": "BMP Parser",
+      "description": "Implementation of a parser for BMP image files in C as part of Computer Architecture course.",
+      "tags": ["C", "Parser", "Image Processing", "Low-Level Programming"],
+      "link": "https://github.com/Luncenok/bmp_parser",
+      "type": "university"
+    },
+    {
+      "title": "Assembly Project",
+      "description": "Project in assembly language as part of Computer Architecture course.",
+      "tags": ["Assembly", "Low-Level Programming", "Computer Architecture"],
+      "link": "https://github.com/Luncenok/assembly",
+      "type": "university"
+    },
+    {
+      "title": "Museum Synchronization Problem",
+      "description": "Multi-threaded solution to the classical synchronization problem utilizing mutex locks, semaphores, and condition variables to ensure thread safety and prevent deadlocks in concurrent systems.",
+      "tags": ["C", "Multithreading", "Synchronization", "Mutex", "Semaphores"],
+      "link": "https://github.com/Luncenok/museum-problem-c",
+      "type": "university"
+    },
+    {
+      "title": "Vulcan-o-Bot",
+      "description": "A Discord bot written in JavaScript that retrieves data from an electronic school diary system. Provides information about grades and school schedules.",
+      "tags": ["JavaScript", "Discord Bot", "API Integration", "Education", "Automation"],
+      "link": "https://github.com/Luncenok/vulcan-o-bot",
+      "type": "other"
+    },
+    {
+      "title": "ZSK Projects",
+      "description": "Collection of various projects and assignments from technical high school. Showcases programming fundamentals and early development work.",
+      "tags": ["Education", "Programming Basics", "School Projects", "Learning", "PHP", "JavaScript", "HTML", "CSS", "SQL"],
+      "link": "https://github.com/Luncenok/zsk",
+      "type": "other"
+    },
+    {
+      "title": "Python Project PP",
+      "description": "A simple Python script developed during technical high school education. Demonstrates foundational programming concepts.",
+      "tags": ["Python", "School Project", "Scripting", "Education", "Fundamentals"],
+      "link": "https://github.com/Luncenok/PythonProjektNaPP",
+      "type": "other"
+    }
+  ],
+  "university": [
+    {
+      "title": "Introduction to Algorithmic C++",
+      "description": "Course focused on algorithms and problem-solving using C++. Covered sorting algorithms, knapsack problem variations, graph algorithms, and data structures like heaps",
+      "tags": ["C++", "Algorithms", "Data Structures", "Problem Solving"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Algorithms and Data Structures",
+      "description": "Course covering fundamental algorithms and data structures in Python, including knapsack problem implementations, dynamic programming, graph algorithms, and various sorting and searching algorithms.",
+      "tags": ["Python", "Algorithms", "Data Structures", "Dynamic Programming"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Computer Architecture & Low-Level Programming",
+      "description": "Series of projects focused on low-level programming concepts and computer architecture principles, including implementing an INI parser and BMP parser in C, as well as assembly language programming.",
+      "tags": ["C", "Assembly", "Low-Level Programming", "Parsers", "Computer Architecture"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Operating Systems & Concurrent Programming",
+      "description": "Course on operating systems principles and concurrent programming concepts, focusing on multi-threading, synchronization, and process management.",
+      "tags": ["Operating Systems", "Concurrent Programming", "Synchronization", "C"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Artificial Intelligence",
+      "description": "Course inspired by the AIMA book, covering various AI algorithms and techniques including search algorithms (BFS, DFS, A*), local search methods, constraint satisfaction problems, minmax, alphabeta, propositional logic, Bayesian networks, pytorch essentials, regression",
+      "tags": ["AI", "Search Algorithms", "Game Theory", "CSP", "Logic"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Database Systems",
+      "description": "Course covering SQL and database management concepts, including creating, altering, updating, and querying databases using various SQL commands and techniques. Labs focused on writing all types of filtering and grouping queries including subqueries and joins",
+      "tags": ["SQL", "Databases", "Query Design", "Database Management"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Information Theory",
+      "description": "Course on information theory principles, including entropy calculations for words and characters, language analysis, and implementation of compression algorithms such as Huffman coding and LZW.",
+      "tags": ["Information Theory", "Entropy", "Compression Algorithms", "Data Analysis"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Object Programming",
+      "description": "Course focusing on object-oriented programming principles in Java and C++, with practical projects including a fighting ants simulator in Java and a car race simulation in C++.",
+      "tags": ["OOP", "Java", "C++", "Software Design"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Statistics",
+      "description": "Course covering statistical analysis techniques using R language, including descriptive statistics, hypothesis testing (t-tests, z-tests, proportion tests), comparative analyses, and regression techniques.",
+      "tags": ["Statistics", "R", "Data Analysis", "Hypothesis Testing", "Regression"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Computer Networks",
+      "description": "Course covering the fundamentals of computer networking, including network protocols and routing",
+      "tags": ["Computer Networks", "Protocols", "Routing"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Data Visualization",
+      "description": "Course on data visualization principles and best practices using R language, including creating effective and truthful visualizations and developing interactive web applications with Shiny.",
+      "tags": ["Data Visualization", "R", "Shiny", "Data Analysis"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Elements of Convex Optimization",
+      "description": "Course on optimization algorithms for convex functions, including gradient descent and stochastic gradient descent methods and their applications.",
+      "tags": ["Optimization", "Gradient Descent", "SGD", "Mathematics"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Robotics",
+      "description": "Course covering fundamentals of robotics using Python, including coordinate transformations, Kalman filters, PID controllers, and forward and inverse kinematics calculations.",
+      "tags": ["Robotics", "Python", "Kinematics", "Control Systems", "Kalman Filters"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Software Engineering",
+      "description": "Course on software development methodologies, covering version control, design patterns, project management, planning, unit testing, acceptance testing, non-functional requirements, and performance testing.",
+      "tags": ["Software Engineering", "Design Patterns", "Testing", "Project Management"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Machine Learning",
+      "description": "Course on machine learning techniques including Bayesian networks, decision trees, random forests, support vector machines, k-means clustering, and k-nearest neighbors, Weka.",
+      "tags": ["Machine Learning", "Decision Trees", "SVM", "Clustering", "Weka"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Deep Learning",
+      "description": "Course covering neural networks and deep learning techniques, including convolutional neural networks, U-Net architecture, and recurrent neural networks",
+      "tags": ["Deep Learning", "Neural Networks", "CNN", "RNN", "Computer Vision"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Internet Applications",
+      "description": "Course on web development technologies including React, AJAX, Node.js, and WebSockets for building modern interactive web applications.",
+      "tags": ["Web Development", "React", "Node.js", "WebSockets", "AJAX"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Innovative Entrepreneurship",
+      "description": "Course on business development and startup principles, covering lean canvas, minimum viable product, business model canvas, behavior analysis, promotion strategies, and market segmentation.",
+      "tags": ["Entrepreneurship", "Business Development", "MVP", "Market Strategy"],
+      "link": null,
+      "type": "university"
+    },
+    {
+      "title": "Operational Research",
+      "description": "Course on operations research techniques using PuLP library, covering duality theory, transportation simplex, integer programming, particle swarm optimization, sensitivity analysis, and minimum spanning tree problems.",
+      "tags": ["Operations Research", "Optimization", "Linear Programming", "PuLP"],
+      "link": null,
+      "type": "university"
+    }
+  ]
+}
