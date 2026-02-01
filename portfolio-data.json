@@ -6,7 +6,9 @@
     "contact": [
       { "platform": "Email", "url": "mailto:mateusz.idziejczak@student.put.poznan.com", "icon": "email" },
       { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/mateusz-idziejczak-a2aa65248", "icon": "linkedin" },
-      { "platform": "GitHub", "url": "https://github.com/Luncenok", "icon": "github" }
+      { "platform": "GitHub", "url": "https://github.com/Luncenok", "icon": "github" },
+      { "platform": "Google Scholar", "url": "https://scholar.google.com/citations?user=UU1X8bIAAAAJ&hl=pl", "icon": "scholar" },
+      { "platform": "CV", "url": "./Mateusz_Idziejczak_Optimized_CV.pdf", "icon": "email" }
     ]
   },
   "researchPapers": [
@@ -33,6 +35,13 @@
       "description": "A platform for analyzing and comparing the persuasive capabilities of Large Language Models through simulated social deduction gameplay inspired by Among US. This framework enables systematic assessment of LLM persuasive abilities.",
       "tags": ["AI", "LLM", "Game Framework", "Research", "Python"],
       "link": "https://github.com/Farmerobot/among_them",
+      "type": "ai"
+    },
+    {
+      "title": "AI-Powered CV Generator",
+      "description": "This Streamlit application leverages the power of Google's Gemini AI to help users create professional, tailored CVs that are optimized for specific job descriptions. It provides a complete workflow from scraping a job posting to generating a polished PDF, with AI-driven feedback and editing at every step.",
+      "tags": ["AI", "LLM", "CV Generator", "Streamlit", "Python", "Gemini API"],
+      "link": "https://github.com/Luncenok/google-hackaton-2025",
       "type": "ai"
     },
     {
@@ -153,6 +162,13 @@
       "tags": ["Android", "Google Codelabs", "Kotlin", "UI", "Learning"],
       "link": "https://developer.android.com/courses/kotlin-fundamentals/course",
       "type": "learning"
+    },
+    {
+      "title": "Distributed Hospital Reservation System",
+      "description": "This project is a distributed application for managing hospital reservations, built using Python, Flask, and a 2-node Cassandra cluster.",
+      "tags": ["Python", "Distributed Systems", "Data Management", "Big Data", "Cassandra", "Flask", "Docker"],
+      "link": "https://github.com/Luncenok/big-data-project",
+      "type": "university"
     },
     {
       "title": "Java Ants Project",
