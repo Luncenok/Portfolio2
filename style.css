@@ -79,7 +79,7 @@ a:hover {
 
 /* Layout Components */
 header {
-    padding: var(--space-xl) var(--space-md);
+    padding: var(--space-md) var(--space-md);
     text-align: center;
     position: relative;
 }
@@ -118,7 +118,7 @@ main {
 }
 
 section {
-    margin: var(--space-xl) 0;
+    margin: var(--space-lg) 0;
     position: relative;
 }
 

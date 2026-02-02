@@ -130,7 +130,129 @@ function generateUtopianPalette() {
             break;
     }
     
+    // Enforce contrast ratios
+    palette = ensureAccessiblePalette(palette);
+    
     return palette;
+}
+
+/**
+ * Ensures the palette meets WCAG AA standards (4.5:1 contrast ratio)
+ */
+function ensureAccessiblePalette(palette) {
+    const minRatio = 4.5;
+    
+    // 1. Ensure Text vs Background
+    // Darken text if needed
+    let safety = 0;
+    while (getContrastRatio(palette.text, palette.background) < minRatio && safety < 20) {
+        palette.text.l = Math.max(0, palette.text.l - 5);
+        safety++;
+    }
+    
+    // 2. Ensure Primary vs Background (for links, text headings)
+    // Darken primary if needed
+    safety = 0;
+    while (getContrastRatio(palette.primary, palette.background) < minRatio && safety < 50) {
+        palette.primary.l = Math.max(0, palette.primary.l - 2);
+        safety++;
+    }
+    
+    // 3. Ensure Primary vs White (for buttons/tags with white text)
+    // If primary is too light for white text, we might need to darken it further,
+    // OR we might need to conditionally change the text color on primary elements.
+    // For this generic implementation, we'll try to keep primary dark enough for white text.
+    const white = { h: 0, s: 0, l: 100 };
+    safety = 0;
+    while (getContrastRatio(palette.primary, white) < minRatio && safety < 50) {
+        palette.primary.l = Math.max(0, palette.primary.l - 2);
+        safety++;
+    }
+
+    // 4. Ensure Accent vs Background (for name gradient)
+    safety = 0;
+    while (getContrastRatio(palette.accent, palette.background) < minRatio && safety < 50) {
+        palette.accent.l = Math.max(0, palette.accent.l - 2);
+        safety++;
+    }
+
+    // 5. Ensure Secondary vs Background (end of name gradient)
+    safety = 0;
+    while (getContrastRatio(palette.secondary, palette.background) < minRatio && safety < 50) {
+        palette.secondary.l = Math.max(0, palette.secondary.l - 2);
+        safety++;
+    }
+
+    return palette;
+}
+
+// =============================================================================
+// COLOR ACCESSIBILITY HELPERS
+// =============================================================================
+
+/**
+ * Calculates the contrast ratio between two HSL colors
+ * Returns a value between 1 and 21
+ */
+function getContrastRatio(hsl1, hsl2) {
+    const l1 = getLuminance(hslToRgb(hsl1.h, hsl1.s, hsl1.l));
+    const l2 = getLuminance(hslToRgb(hsl2.h, hsl2.s, hsl2.l));
+    
+    const lightest = Math.max(l1, l2);
+    const darkest = Math.min(l1, l2);
+    
+    return (lightest + 0.05) / (darkest + 0.05);
+}
+
+/**
+ * Calculates the relative luminance of an RGB color
+ * Formula from WCAG 2.0
+ */
+function getLuminance(rgb) {
+    const a = [rgb.r, rgb.g, rgb.b].map(v => {
+        v /= 255;
+        return v <= 0.03928
+            ? v / 12.92
+            : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return a[0] * 0.2126 + a[1] * 0.7152 + a[2] * 0.0722;
+}
+
+/**
+ * Converts HSL to RGB
+ * Assumes h, s, and l are contained in [0, 360], [0, 100], [0, 100]
+ * Returns object {r, g, b} in range [0, 255]
+ */
+function hslToRgb(h, s, l) {
+    s /= 100;
+    l /= 100;
+
+    let c = (1 - Math.abs(2 * l - 1)) * s,
+        x = c * (1 - Math.abs(((h / 60) % 2) - 1)),
+        m = l - c / 2,
+        r = 0,
+        g = 0,
+        b = 0;
+
+    if (0 <= h && h < 60) {
+        r = c; g = x; b = 0;
+    } else if (60 <= h && h < 120) {
+        r = x; g = c; b = 0;
+    } else if (120 <= h && h < 180) {
+        r = 0; g = c; b = x;
+    } else if (180 <= h && h < 240) {
+        r = 0; g = x; b = c;
+    } else if (240 <= h && h < 300) {
+        r = x; g = 0; b = c;
+    } else if (300 <= h && h < 360) {
+        r = c; g = 0; b = x;
+    }
+
+    return {
+        r: Math.round((r + m) * 255),
+        g: Math.round((g + m) * 255),
+        b: Math.round((b + m) * 255)
+    };
 }
 
 /**
