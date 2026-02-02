@@ -8,7 +8,7 @@
       { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/mateusz-idziejczak-a2aa65248", "icon": "linkedin" },
       { "platform": "GitHub", "url": "https://github.com/Luncenok", "icon": "github" },
       { "platform": "Google Scholar", "url": "https://scholar.google.com/citations?user=UU1X8bIAAAAJ&hl=pl", "icon": "scholar" },
-      { "platform": "CV", "url": "./Mateusz_Idziejczak_Optimized_CV.pdf", "icon": "email" }
+      { "platform": "CV", "url": "./MateuszIdziejczakCV.pdf", "icon": "email" }
     ]
   },
   "researchPapers": [

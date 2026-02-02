@@ -1,0 +1,12 @@
+[project]
+name = "portfolio2"
+version = "0.1.0"
+description = "A Python-based CV generator using ReportLab to create professional PDF resumes."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+  {name = "Mateusz Idziejczak", email = "mateusz.idziejczak@gmail.com"}
+]
+dependencies = [
+    "reportlab>=4.4.9",
+]
